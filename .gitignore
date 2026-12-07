@@ -1,0 +1,6 @@
+.env
+.env.*
+*.pt
+runs/
+__pycache__/
+.ipynb_checkpoints/
