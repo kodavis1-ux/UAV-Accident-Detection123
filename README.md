@@ -2,16 +2,20 @@
 
 An AI-powered UAV computer vision research project utilizing deep learning and YOLO architectures to detect vehicles, identify traffic accidents, and support emergency response through aerial scene monitoring.
 
+## Final model: YOLOv11 Nano (YOLO11n)
+
+The project team reports that the annotated Roboflow dataset was imported into Google Colab and trained using YOLOv11 Nano. The notebook records 25- and 50-epoch configurations at 640 pixels, batch size 8, and seed 42. Earlier YOLO experiments are retained as research history.
+
 ## Research overview
 North Carolina A&T State University — UAV computer vision research. The project explores aerial object detection as a potential aid to traffic incident monitoring and emergency response.
 
 ## Annotated dataset
 [Roboflow Universe — UAV Accident Detection](https://universe.roboflow.com/kenneths-workspace-z2z91/uav-accident-detection-123)
 
-The final dataset workflow in the notebook downloads version 2, merges duplicate `Car` and `car` class IDs, and checks annotation structure. Corrected classes: accident, car, fire, largecar, person. The assignment requires at least 200 images and 50 contributions per student; these counts and individual contributions have not been independently verified here.
+The final dataset workflow in the notebook downloads version 2, merges duplicate `Car` and `car` class IDs, and checks annotation structure. Corrected classes: accident, car, fire, largecar, person. The assignment requires at least 200 images and 50 contributions per student; The team reports 200 images and working annotations on Roboflow. Individual contributions and annotation quality have not been independently audited.
 
 ## Source code
-[Google Colab research notebook](notebooks/UAV_Vehicle_drone_detection.ipynb) — original experimental workflow, with credentials and saved outputs removed for safe sharing.
+[Open in Google Colab](https://colab.research.google.com/github/kodavis1-ux/UAV-Accident-Detection123/blob/main/notebooks/UAV_Vehicle_drone_detection.ipynb) | [Source notebook](notebooks/UAV_Vehicle_drone_detection.ipynb) — original experimental workflow, with credentials and saved outputs removed for safe sharing.
 
 | Model | Training configuration recorded in notebook |
 |---|---|
